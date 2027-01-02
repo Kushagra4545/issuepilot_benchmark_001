@@ -6,6 +6,4 @@ def convert_to_utc(date_string):
 
     date = isoparse(date_string)
 
-    return date.replace(
-        tzinfo=timezone.utc
-    ).isoformat()
+    return date.astimezone(timezone.utc).isoformat()
